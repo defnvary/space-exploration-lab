@@ -14,8 +14,11 @@ public class SpaceTravel {
     System.out.println("At what speed (in miles) will the rocket travel?");
     speed = input.nextDouble();
     System.out.println("How much time (in hours) will the rocket travel?");
-    time = input.Double();
+    time = input.nextDouble();
 
+    int distance = measureDistance(speed, time);
     System.out.println("The distance the rocket will travel at " + speed +" miles in "+ time + " hours is " + distance + " miles/hour." );
   }
+
+  public static native int measureDistance(double x, double y);
 }
